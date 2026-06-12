@@ -73,7 +73,11 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497">+2 to Wound Chart rolls, +1 ATK for each enemy within 6&quot; when making Melee attacks.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Berserker" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="9342-98b2-3999-e72b">
+          <characteristics>
+            <characteristic name="Description" typeId="2097-6b28-77f5-3175">+2 to Wound Chart rolls, +1 ATK for each enemy within 6&quot; when making Melee attacks.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -100,7 +104,11 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">2</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497">This model cannot climb up or down.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Cavalry" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="0f0b-6308-1220-5291">
+          <characteristics>
+            <characteristic name="Description" typeId="2097-6b28-77f5-3175">This model cannot climb up or down.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -123,7 +131,6 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">2</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">5</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
           </characteristics>
         </profile>
       </profiles>
@@ -144,7 +151,11 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497">This model can re-roll its Run and Charge rolls.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Beast" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="72c9-3611-778d-d8b3">
+          <characteristics>
+            <characteristic name="Description" typeId="2097-6b28-77f5-3175">This model can re-roll its Run and Charge rolls.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -171,7 +182,11 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
+          </characteristics>
+        </profile>
+        <profile name="Ambusher" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="fe73-10d2-2c7f-8058">
+          <characteristics>
+            <characteristic name="Description" typeId="2097-6b28-77f5-3175">Place this model anywhere on the table 4&quot; or more from enemy models on Game Turn 1 as its Move Action in the Movement Phase. It may act as normal in the Combat Phase.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -198,7 +213,11 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
+          </characteristics>
+        </profile>
+        <profile name="Assassin" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="c4f4-c44d-233a-fc8c">
+          <characteristics>
+            <characteristic name="Description" typeId="2097-6b28-77f5-3175">This model has Flight/Agile. This model always has the benefits of the Aura Power applied to it.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -214,7 +233,7 @@
       </categoryLinks>
       <infoLinks>
         <infoLink name="Aura" id="3b85-85ab-b45e-1ca9" hidden="false" type="profile" targetId="c799-779b-6202-881b"/>
-        <infoLink name="Flight/Agile" id="05ec-d320-5554-959d" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+        <infoLink name="Flight/Agile" id="2bb9-40cc-170a-a08d" hidden="false" type="profile" targetId="ceae-4421-3c56-9801"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Pistolier" hidden="false" id="e1bb-6b4c-94d1-b072">
@@ -232,17 +251,16 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
           </characteristics>
         </profile>
-        <profile name="Pistolier Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="3d2d-8a57-edd2-53e7">
+        <profile name="Pistolier Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapons" hidden="false" id="3d2d-8a57-edd2-53e7">
           <characteristics>
             <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">10&quot;</characteristic>
             <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">1</characteristic>
             <characteristic name="Notes" typeId="f791-d9cf-01d3-c189">This weapon rerolls failed hit rolls.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Pistolier Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="aa61-c442-e8db-e921">
+        <profile name="Pistolier Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapons" hidden="false" id="aa61-c442-e8db-e921">
           <characteristics>
             <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">10&quot;</characteristic>
             <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">1</characteristic>
@@ -270,14 +288,18 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497">Aiming is a Free Action for this model.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Heavy Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="8519-fb09-fb60-4b71">
+        <profile name="Heavy Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapons" hidden="false" id="8519-fb09-fb60-4b71">
           <characteristics>
             <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">20&quot;</characteristic>
             <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">2</characteristic>
             <characteristic name="Notes" typeId="f791-d9cf-01d3-c189"/>
+          </characteristics>
+        </profile>
+        <profile name="Heavy Ranged" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="f524-a782-6d0c-e2e9">
+          <characteristics>
+            <characteristic name="Description" typeId="2097-6b28-77f5-3175">Aiming is a Free Action for this model.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -310,10 +332,9 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
           </characteristics>
         </profile>
-        <profile name="Shredder Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="43f9-5a66-3828-abf1">
+        <profile name="Shredder Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapons" hidden="false" id="43f9-5a66-3828-abf1">
           <characteristics>
             <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">20&quot;</characteristic>
             <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">2</characteristic>
@@ -344,7 +365,6 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
           </characteristics>
         </profile>
       </profiles>
@@ -377,12 +397,11 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Trait - Flight/Agile" id="1f51-7cfa-a44d-6345" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+        <infoLink name="Flight/Agile" id="bae6-41c5-1aab-8fbd" hidden="false" type="profile" targetId="ceae-4421-3c56-9801"/>
       </infoLinks>
       <entryLinks>
         <entryLink import="true" name="Abilities" hidden="false" id="02a2-80ee-b745-3d5b" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
@@ -413,7 +432,11 @@
             <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
             <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
             <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-            <characteristic name="Notes" typeId="7228-3d57-5220-f497">When using Powers, all Willpower Successes &amp; Failures are treated as Critical Successes &amp; Critical Failures.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Fanatic" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="0e16-4614-4ffb-8407">
+          <characteristics>
+            <characteristic name="Description" typeId="2097-6b28-77f5-3175">When using Powers, all Willpower Successes &amp; Failures are treated as Critical Successes &amp; Critical Failures.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -430,62 +453,62 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <entryLinks>
-    <entryLink import="true" name="Berserker" hidden="false" id="9d3b-b430-2547-ff6b" targetId="049e-5602-0830-33e4" type="selectionEntry">
+    <entryLink import="true" name="Berserker" hidden="false" id="9d3b-b430-2547-ff6b" targetId="049e-5602-0830-33e4" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="default-category" id="c9e6-527d-1f52-578c" primary="true" name="Melee"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Breacher" hidden="false" id="4f45-f0e2-b8a8-6bb1" targetId="2193-1384-14c3-bb69" type="selectionEntry">
+    <entryLink import="true" name="Breacher" hidden="false" id="4f45-f0e2-b8a8-6bb1" targetId="2193-1384-14c3-bb69" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="default-category" id="75a0-a79f-568b-56b4" primary="true" name="Melee"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Cavalry" hidden="false" id="09af-b7d0-7ecb-b069" targetId="be89-fd30-895d-ca76" type="selectionEntry">
+    <entryLink import="true" name="Cavalry" hidden="false" id="09af-b7d0-7ecb-b069" targetId="be89-fd30-895d-ca76" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="default-category" id="258b-4296-6306-8fdd" primary="true" name="Melee"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Ambusher" hidden="false" id="cadf-8a8e-f974-1e86" targetId="1330-b24f-ff3b-a3b4" type="selectionEntry">
+    <entryLink import="true" name="Ambusher" hidden="false" id="cadf-8a8e-f974-1e86" targetId="1330-b24f-ff3b-a3b4" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="4155-6f13-c3e0-0ca8" id="16b8-7a5d-8a65-9e5f" primary="true" name="Fast"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Assassin" hidden="false" id="cad4-fc3c-6f69-d132" targetId="31db-d83a-ce12-ba9f" type="selectionEntry">
+    <entryLink import="true" name="Assassin" hidden="false" id="cad4-fc3c-6f69-d132" targetId="31db-d83a-ce12-ba9f" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="4155-6f13-c3e0-0ca8" id="28bc-db9a-2fcf-cc3c" primary="true" name="Fast"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Beast" hidden="false" id="0b4f-bd9d-ad8d-a6b4" targetId="efaf-7a55-92b8-0dd7" type="selectionEntry">
+    <entryLink import="true" name="Beast" hidden="false" id="0b4f-bd9d-ad8d-a6b4" targetId="efaf-7a55-92b8-0dd7" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="4155-6f13-c3e0-0ca8" id="7179-e88f-7a6a-cc81" primary="true" name="Fast"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Pistolier" hidden="false" id="29b5-cc70-36f0-72d1" targetId="e1bb-6b4c-94d1-b072" type="selectionEntry">
+    <entryLink import="true" name="Pistolier" hidden="false" id="29b5-cc70-36f0-72d1" targetId="e1bb-6b4c-94d1-b072" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="c347-b951-731d-53a9" id="1fc9-c896-81a1-b2b9" primary="true" name="Ranged"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Heavy Ranged" hidden="false" id="2c21-8286-bb88-b3a5" targetId="da06-21f2-e5ae-2425" type="selectionEntry">
+    <entryLink import="true" name="Heavy Ranged" hidden="false" id="2c21-8286-bb88-b3a5" targetId="da06-21f2-e5ae-2425" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="c347-b951-731d-53a9" id="8430-c0c9-70a7-80d1" primary="true" name="Ranged"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Shredder" hidden="false" id="89c6-7d5b-4962-a52c" targetId="557c-97e9-1091-a2f0" type="selectionEntry">
+    <entryLink import="true" name="Shredder" hidden="false" id="89c6-7d5b-4962-a52c" targetId="557c-97e9-1091-a2f0" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="c347-b951-731d-53a9" id="7590-0617-8b29-5f5f" primary="true" name="Ranged"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Specialist" hidden="false" id="9c67-3efe-d7e8-0c93" targetId="237a-b77d-71f0-0196" type="selectionEntry">
+    <entryLink import="true" name="Specialist" hidden="false" id="9c67-3efe-d7e8-0c93" targetId="237a-b77d-71f0-0196" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="1f2f-b1af-42d9-80ec" id="1591-66e4-000c-fb35" primary="true" name="Support"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Mobile Support" hidden="false" id="d3b4-a4d2-c58c-46ad" targetId="0ad6-389b-8b6b-752b" type="selectionEntry">
+    <entryLink import="true" name="Mobile Support" hidden="false" id="d3b4-a4d2-c58c-46ad" targetId="0ad6-389b-8b6b-752b" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="1f2f-b1af-42d9-80ec" id="4159-3e45-cc5d-a15f" primary="true" name="Support"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Fanatic" hidden="false" id="7446-8f5a-03f2-cb4e" targetId="6598-083c-b889-9e96" type="selectionEntry">
+    <entryLink import="true" name="Fanatic" hidden="false" id="7446-8f5a-03f2-cb4e" targetId="6598-083c-b889-9e96" type="selectionEntry" sortIndex="">
       <categoryLinks>
         <categoryLink targetId="1f2f-b1af-42d9-80ec" id="6eb1-ac15-610b-de3f" primary="true" name="Support"/>
       </categoryLinks>
@@ -581,7 +604,7 @@
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Flight/Agile" hidden="false" id="590c-b5da-1ab6-5024" sortIndex="4">
           <infoLinks>
-            <infoLink name="Trait - Flight/Agile" id="2a7e-8653-4c56-a614" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+            <infoLink name="Flight/Agile" id="9ce5-a04d-34b2-8233" hidden="false" type="profile" targetId="ceae-4421-3c56-9801"/>
           </infoLinks>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="24c4-09ce-f8c6-76ba" includeChildSelections="false"/>
@@ -599,7 +622,7 @@
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Ranged Weapon" hidden="false" id="b042-eba1-7e39-586f" sortIndex="8">
           <infoLinks>
-            <infoLink name="Ranged Weapon (rerolls failed hit rolls)" id="1a31-e11d-671c-9f7a" hidden="false" type="profile" targetId="c08d-34db-efe9-dd05"/>
+            <infoLink name="Ranged Weapon" id="1a31-e11d-671c-9f7a" hidden="false" type="profile" targetId="c08d-34db-efe9-dd05"/>
           </infoLinks>
         </selectionEntry>
       </selectionEntries>

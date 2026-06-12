@@ -91,7 +91,6 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
     <profile name="Basic Melee" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="1507-861a-9c81-9e78">
@@ -104,7 +103,6 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">2</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
-        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
     <profile name="Basic Ranged" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="a306-b13b-5a73-2b54">
@@ -117,7 +115,6 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
     <profile name="Basic Support" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="4ec4-bdb5-83d4-6cb7">
@@ -130,17 +127,16 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
-    <profile name="Basic Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="de96-8037-ee51-3aa3">
+    <profile name="Basic Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapons" hidden="false" id="de96-8037-ee51-3aa3">
       <characteristics>
         <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">20&quot;</characteristic>
         <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">2</characteristic>
         <characteristic name="Notes" typeId="f791-d9cf-01d3-c189"/>
       </characteristics>
     </profile>
-    <profile name="Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="c08d-34db-efe9-dd05">
+    <profile name="Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapons" hidden="false" id="c08d-34db-efe9-dd05">
       <characteristics>
         <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">6&quot;</characteristic>
         <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">1</characteristic>
@@ -157,7 +153,6 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
-        <characteristic name="Notes" typeId="7228-3d57-5220-f497">Summoned models cannot Pray, do not give up Kill Points, any experience they earn goes to the Summoner, and they can never have their Save reduced below 4 or ignored.</characteristic>
       </characteristics>
     </profile>
     <profile name="Clobber" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="b800-30c2-8e71-e9de">
@@ -363,6 +358,11 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
         <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Give Target Ally a Time Slip Token. They may remove this token to turn any single failed To Hit, Save, Charge, or Stat Check (such as Willpower checks, etc.) roll of theirs into a success.</characteristic>
       </characteristics>
     </profile>
+    <profile name="Flight/Agile" typeId="787f-3da4-c8b6-c21c" typeName="Traits" hidden="false" id="ceae-4421-3c56-9801">
+      <characteristics>
+        <characteristic name="Description" typeId="b232-f734-81ad-d968">Models with this Trait ignore elevation when making Move Actions. They measure as normal when making Charge Actions.</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <profileTypes>
     <profileType name="Class" id="4e72-f77b-8861-1b03" hidden="false" kind="model" sortIndex="1">
@@ -375,37 +375,57 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
         <characteristicType name="ATK" id="e12d-8d65-c1e1-0805" kind="annotation"/>
         <characteristicType name="SAV" id="80b4-e006-c67b-0067" kind="annotation"/>
         <characteristicType name="Melee" id="ba1f-5803-6776-d687" kind="annotation"/>
-        <characteristicType name="Notes" id="7228-3d57-5220-f497" kind="longText"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Ability" id="a372-7518-7a45-fe70" hidden="false" kind="ability" sortIndex="3">
+    <profileType name="Ability" id="a372-7518-7a45-fe70" hidden="false" kind="ability" sortIndex="4">
       <characteristicTypes>
         <characteristicType name="Description" id="74f0-d98a-ac43-a59f" kind="longText"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Trait" id="787f-3da4-c8b6-c21c" hidden="false" kind="rule" sortIndex="2">
+    <profileType name="Traits" id="787f-3da4-c8b6-c21c" hidden="false" kind="ability" sortIndex="3">
       <characteristicTypes>
         <characteristicType name="Description" id="b232-f734-81ad-d968" kind="longText"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Powers" id="af45-d003-e0f1-1151" hidden="false" kind="spell" sortIndex="5">
+    <profileType name="Powers" id="af45-d003-e0f1-1151" hidden="false" kind="spell" sortIndex="6">
       <characteristicTypes>
         <characteristicType name="Description" id="658b-8bf5-856e-a1c8" kind="longText"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Ranged Weapon" id="d896-9b11-188a-dfaf" hidden="false" kind="weapon" sortIndex="4">
+    <profileType name="Ranged Weapons" id="d896-9b11-188a-dfaf" hidden="false" kind="weapon" sortIndex="5">
       <characteristicTypes>
         <characteristicType name="Range" id="2cb9-ca3e-97a5-b829" kind="annotation"/>
         <characteristicType name="Shots" id="b028-8bf1-c0fe-e048" kind="annotation"/>
         <characteristicType name="Notes" id="f791-d9cf-01d3-c189" kind="longText"/>
       </characteristicTypes>
     </profileType>
+    <profileType name="Class Ability" id="0a3c-1984-b62f-8891" hidden="false" kind="ability" sortIndex="2">
+      <characteristicTypes>
+        <characteristicType name="Description" id="2097-6b28-77f5-3175" kind="longText"/>
+      </characteristicTypes>
+    </profileType>
   </profileTypes>
   <entryLinks>
-    <entryLink import="true" name="Basic Fast" hidden="false" id="c0c9-6fe5-e2b6-dd91" targetId="0b18-1a39-bc3d-c321" type="selectionEntry"/>
-    <entryLink import="true" name="Basic Melee" hidden="false" id="8ddc-cfa6-6898-dce8" targetId="7431-5498-96c4-ea18" type="selectionEntry"/>
-    <entryLink import="true" name="Basic Ranged" hidden="false" id="edb0-6902-2257-892d" targetId="f9a5-4c3c-1cb3-755f" type="selectionEntry"/>
-    <entryLink import="true" name="Basic Support" hidden="false" id="4b0e-8ce0-50a7-668d" targetId="9ffe-39e8-bfb6-399b" type="selectionEntry"/>
+    <entryLink import="true" name="Basic Fast" hidden="false" id="c0c9-6fe5-e2b6-dd91" targetId="0b18-1a39-bc3d-c321" type="selectionEntry" sortIndex="">
+      <categoryLinks>
+        <categoryLink targetId="4155-6f13-c3e0-0ca8" id="c177-132c-154e-2e4d" primary="true" name="Fast"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Basic Melee" hidden="false" id="8ddc-cfa6-6898-dce8" targetId="7431-5498-96c4-ea18" type="selectionEntry" sortIndex="">
+      <categoryLinks>
+        <categoryLink targetId="default-category" id="bc5d-0bfc-14ba-9ced" primary="true" name="Melee"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Basic Ranged" hidden="false" id="edb0-6902-2257-892d" targetId="f9a5-4c3c-1cb3-755f" type="selectionEntry" sortIndex="">
+      <categoryLinks>
+        <categoryLink targetId="c347-b951-731d-53a9" id="faf8-6d06-9947-7b97" primary="true" name="Ranged"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Basic Support" hidden="false" id="4b0e-8ce0-50a7-668d" targetId="9ffe-39e8-bfb6-399b" type="selectionEntry" sortIndex="">
+      <categoryLinks>
+        <categoryLink targetId="1f2f-b1af-42d9-80ec" id="9704-cdba-3630-6799" primary="true" name="Support"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Abilities" id="e2e2-0989-bbf4-e348" hidden="false">
@@ -559,7 +579,7 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa16-4e3f-6227-1d07" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Flight/Agile" id="c76d-419c-91a0-3c78" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+            <infoLink name="Flight/Agile" id="d25f-c8ce-b738-ad1b" hidden="false" type="profile" targetId="ceae-4421-3c56-9801"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Power (6&quot; range)" hidden="false" id="fed2-98c8-8160-1f26">
@@ -631,6 +651,13 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
             <infoLink name="Summoned" id="4cd3-e38b-405a-d8ea" hidden="false" type="profile" targetId="ab7c-68a9-2feb-df6e"/>
             <infoLink name="Summon" id="9389-5d9e-fbc0-933b" hidden="false" type="profile" targetId="75f1-d553-4e58-afd5"/>
           </infoLinks>
+          <profiles>
+            <profile name="Summoned" typeId="0a3c-1984-b62f-8891" typeName="Class Ability" hidden="false" id="5205-72f4-6435-41de">
+              <characteristics>
+                <characteristic name="Description" typeId="2097-6b28-77f5-3175">Summoned models cannot Pray, do not give up Kill Points, any experience they earn goes to the Summoner, and they can never have their Save reduced below 4 or ignored.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="6. Time Slip" hidden="false" id="87b4-cb13-f058-70f6">
           <constraints>
@@ -675,11 +702,6 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
       </selectionEntries>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
-  <sharedRules>
-    <rule name="Flight/Agile" id="e695-106b-9bf8-1bb5" hidden="false">
-      <description>Models with this Trait ignore elevation when making Move Actions. They measure as normal when making Charge Actions.</description>
-    </rule>
-  </sharedRules>
   <costTypes>
     <costType name="Points" id="a788-10d3-fa12-ec0e" defaultCostLimit="7"/>
   </costTypes>
