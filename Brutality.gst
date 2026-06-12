@@ -406,29 +406,29 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
     </profileType>
   </profileTypes>
   <entryLinks>
-    <entryLink import="true" name="Basic Fast" hidden="false" id="c0c9-6fe5-e2b6-dd91" targetId="0b18-1a39-bc3d-c321" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Basic Fast" hidden="false" id="c0c9-6fe5-e2b6-dd91" targetId="0b18-1a39-bc3d-c321" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="4155-6f13-c3e0-0ca8" id="c177-132c-154e-2e4d" primary="true" name="Fast"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Basic Melee" hidden="false" id="8ddc-cfa6-6898-dce8" targetId="7431-5498-96c4-ea18" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Basic Melee" hidden="false" id="8ddc-cfa6-6898-dce8" targetId="7431-5498-96c4-ea18" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="default-category" id="bc5d-0bfc-14ba-9ced" primary="true" name="Melee"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Basic Ranged" hidden="false" id="edb0-6902-2257-892d" targetId="f9a5-4c3c-1cb3-755f" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Basic Ranged" hidden="false" id="edb0-6902-2257-892d" targetId="f9a5-4c3c-1cb3-755f" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="c347-b951-731d-53a9" id="faf8-6d06-9947-7b97" primary="true" name="Ranged"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Basic Support" hidden="false" id="4b0e-8ce0-50a7-668d" targetId="9ffe-39e8-bfb6-399b" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Basic Support" hidden="false" id="4b0e-8ce0-50a7-668d" targetId="9ffe-39e8-bfb6-399b" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="1f2f-b1af-42d9-80ec" id="9704-cdba-3630-6799" primary="true" name="Support"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Abilities" id="e2e2-0989-bbf4-e348" hidden="false">
+    <selectionEntryGroup name="Abilities" id="e2e2-0989-bbf4-e348" hidden="false" defaultSelectionEntryId="none">
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Toxic/Burning/Poisonous" hidden="false" id="2276-5c31-2423-79a1">
           <constraints>
@@ -532,7 +532,7 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e16-e874-1b43-ee1d-max" includeChildSelections="false"/>
       </constraints>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Traits" id="516b-805b-71b1-60d1" hidden="false">
+    <selectionEntryGroup name="Traits" id="516b-805b-71b1-60d1" hidden="false" defaultSelectionEntryId="none">
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Movement" hidden="false" id="8372-1088-dc1c-8822">
           <constraints>
@@ -609,7 +609,7 @@ Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agi
         <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="6606-2cfb-ff80-1b5a-max" includeChildSelections="false"/>
       </constraints>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Powers" id="d18f-a051-03b4-33f1" hidden="false">
+    <selectionEntryGroup name="Powers" id="d18f-a051-03b4-33f1" hidden="false" defaultSelectionEntryId="none">
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="1. Barrier" hidden="false" id="2f19-dc91-cf37-d230">
           <infoLinks>

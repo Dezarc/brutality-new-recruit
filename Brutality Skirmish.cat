@@ -453,69 +453,69 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <entryLinks>
-    <entryLink import="true" name="Berserker" hidden="false" id="9d3b-b430-2547-ff6b" targetId="049e-5602-0830-33e4" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Berserker" hidden="false" id="9d3b-b430-2547-ff6b" targetId="049e-5602-0830-33e4" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="default-category" id="c9e6-527d-1f52-578c" primary="true" name="Melee"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Breacher" hidden="false" id="4f45-f0e2-b8a8-6bb1" targetId="2193-1384-14c3-bb69" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Breacher" hidden="false" id="4f45-f0e2-b8a8-6bb1" targetId="2193-1384-14c3-bb69" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="default-category" id="75a0-a79f-568b-56b4" primary="true" name="Melee"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Cavalry" hidden="false" id="09af-b7d0-7ecb-b069" targetId="be89-fd30-895d-ca76" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Cavalry" hidden="false" id="09af-b7d0-7ecb-b069" targetId="be89-fd30-895d-ca76" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="default-category" id="258b-4296-6306-8fdd" primary="true" name="Melee"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Ambusher" hidden="false" id="cadf-8a8e-f974-1e86" targetId="1330-b24f-ff3b-a3b4" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Ambusher" hidden="false" id="cadf-8a8e-f974-1e86" targetId="1330-b24f-ff3b-a3b4" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="4155-6f13-c3e0-0ca8" id="16b8-7a5d-8a65-9e5f" primary="true" name="Fast"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Assassin" hidden="false" id="cad4-fc3c-6f69-d132" targetId="31db-d83a-ce12-ba9f" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Assassin" hidden="false" id="cad4-fc3c-6f69-d132" targetId="31db-d83a-ce12-ba9f" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="4155-6f13-c3e0-0ca8" id="28bc-db9a-2fcf-cc3c" primary="true" name="Fast"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Beast" hidden="false" id="0b4f-bd9d-ad8d-a6b4" targetId="efaf-7a55-92b8-0dd7" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Beast" hidden="false" id="0b4f-bd9d-ad8d-a6b4" targetId="efaf-7a55-92b8-0dd7" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="4155-6f13-c3e0-0ca8" id="7179-e88f-7a6a-cc81" primary="true" name="Fast"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Pistolier" hidden="false" id="29b5-cc70-36f0-72d1" targetId="e1bb-6b4c-94d1-b072" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Pistolier" hidden="false" id="29b5-cc70-36f0-72d1" targetId="e1bb-6b4c-94d1-b072" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="c347-b951-731d-53a9" id="1fc9-c896-81a1-b2b9" primary="true" name="Ranged"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Heavy Ranged" hidden="false" id="2c21-8286-bb88-b3a5" targetId="da06-21f2-e5ae-2425" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Heavy Ranged" hidden="false" id="2c21-8286-bb88-b3a5" targetId="da06-21f2-e5ae-2425" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="c347-b951-731d-53a9" id="8430-c0c9-70a7-80d1" primary="true" name="Ranged"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Shredder" hidden="false" id="89c6-7d5b-4962-a52c" targetId="557c-97e9-1091-a2f0" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Shredder" hidden="false" id="89c6-7d5b-4962-a52c" targetId="557c-97e9-1091-a2f0" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="c347-b951-731d-53a9" id="7590-0617-8b29-5f5f" primary="true" name="Ranged"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Specialist" hidden="false" id="9c67-3efe-d7e8-0c93" targetId="237a-b77d-71f0-0196" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Specialist" hidden="false" id="9c67-3efe-d7e8-0c93" targetId="237a-b77d-71f0-0196" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="1f2f-b1af-42d9-80ec" id="1591-66e4-000c-fb35" primary="true" name="Support"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Mobile Support" hidden="false" id="d3b4-a4d2-c58c-46ad" targetId="0ad6-389b-8b6b-752b" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Mobile Support" hidden="false" id="d3b4-a4d2-c58c-46ad" targetId="0ad6-389b-8b6b-752b" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="1f2f-b1af-42d9-80ec" id="4159-3e45-cc5d-a15f" primary="true" name="Support"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Fanatic" hidden="false" id="7446-8f5a-03f2-cb4e" targetId="6598-083c-b889-9e96" type="selectionEntry" sortIndex="">
+    <entryLink import="true" name="Fanatic" hidden="false" id="7446-8f5a-03f2-cb4e" targetId="6598-083c-b889-9e96" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="1f2f-b1af-42d9-80ec" id="6eb1-ac15-610b-de3f" primary="true" name="Support"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Traits" id="8b67-918e-18ca-13e3" hidden="false">
+    <selectionEntryGroup name="Traits" id="8b67-918e-18ca-13e3" hidden="false" defaultSelectionEntryId="none">
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Movement" hidden="false" id="52e9-f482-170b-907c" sortIndex="1">
           <modifiers>
