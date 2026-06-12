@@ -91,6 +91,7 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
     <profile name="Basic Melee" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="1507-861a-9c81-9e78">
@@ -103,6 +104,7 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">2</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
     <profile name="Basic Ranged" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="a306-b13b-5a73-2b54">
@@ -115,6 +117,7 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
     <profile name="Basic Support" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="4ec4-bdb5-83d4-6cb7">
@@ -127,18 +130,21 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">2</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+        <characteristic name="Notes" typeId="7228-3d57-5220-f497"/>
       </characteristics>
     </profile>
     <profile name="Basic Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="de96-8037-ee51-3aa3">
       <characteristics>
         <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">20&quot;</characteristic>
         <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">2</characteristic>
+        <characteristic name="Notes" typeId="f791-d9cf-01d3-c189"/>
       </characteristics>
     </profile>
-    <profile name="Ranged Weapon (rerolls failed hit rolls)" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="c08d-34db-efe9-dd05">
+    <profile name="Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="c08d-34db-efe9-dd05">
       <characteristics>
         <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">6&quot;</characteristic>
         <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">1</characteristic>
+        <characteristic name="Notes" typeId="f791-d9cf-01d3-c189">This weapon rerolls failed hit rolls.</characteristic>
       </characteristics>
     </profile>
     <profile name="Summoned" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="ab7c-68a9-2feb-df6e">
@@ -151,6 +157,210 @@
         <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
         <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
         <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+        <characteristic name="Notes" typeId="7228-3d57-5220-f497">Summoned models cannot Pray, do not give up Kill Points, any experience they earn goes to the Summoner, and they can never have their Save reduced below 4 or ignored.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Clobber" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="b800-30c2-8e71-e9de">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">When this model rolls a natural 1 or 2 to hit with a Melee attack, the Target suffers -1 Save when tying to save this damage, in addition to any other modifiers.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Defensive Training" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="abf0-340c-0f43-0d7f">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">When this model is Charged, treat enemy Fighting Skill as -1 this Phase.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Disciplined" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="9ec2-1aa0-58d5-6dc4">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">At the start of each game turn, roll a D10. On a 9 or 10, this model gets a Free Action this turn when activated but may not perform the same Action twice.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Excellent Shot" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="d601-d86a-60f5-c302">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">If this model Aimed, targets of its Ranged attacks do not get Cover bonuses.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Favoured by Ishtar" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="aa4f-442a-f9de-95ef">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">Models with this rule treat rolls of 1 as a success when Praying or Looting.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Fearless" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="9883-96e3-53d7-ba4f">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">This model can only be prevented from Praying or Looting if enemies are visible and within 3&quot; of them instead of 6&quot;.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Life Drain" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="22f6-6a9c-7427-a1c2">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">Each time this model rolls a Critical Hit in Melee, you may heal this model 1 previously lost Hit Point instead of dealing an extra hit as normal.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Lightning Fast" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="1222-b97e-24db-683b">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">This model gets +2 to Run and Charge rolls. When Running, treat their Movement value as +2 higher.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Piercing" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="acd2-91ef-b4ed-f9bb">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">When this model rolls a natural 9 or 10 to hit with a Ranged attack, the Target suffers -1 Save when trying to save this damage, in addition to any other modifiers.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Stealthy" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="231d-9c0e-90dc-1561">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">This model receives an extra +1 Save from cover.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Sturdy" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="41ca-5850-e6fb-a77c">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">When this model suffers Wound Chart rolls, treat results 1-4 as Nothing.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Toxic/Burning/Poisonous" typeId="a372-7518-7a45-fe70" typeName="Ability" hidden="false" id="f625-c2f0-1b50-25aa">
+      <characteristics>
+        <characteristic name="Description" typeId="74f0-d98a-ac43-a59f">This model immediately deals 1 Burning! Token when in base-to-base contact with an enemy model.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Aura" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="c799-779b-6202-881b">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Give Target Ally an Aura Token. As soon as the target ally is in base-to-base contact with an enemy, the enemy immediately takes 2 Wound Chart rolls with no Saves allowed. This resolves before Melee attacks are made.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Barrier" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="e334-3c43-ce0f-0b9d">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Choose one of two options each time you use this power. The line must start within your range and line of sight but may stretch out of range or sight and may be in any direction:
+
+
+
+
+
+
+
+
+Hindering Barrier - Place a 6&quot; long straight line within your range that may not be moved through or over. It provides Partial Cover if shot through (+1 Save).
+
+
+
+
+
+
+
+
+Concealing Barrier - Place a 6&quot; long straight line within your range that may not be seen or shot through, but may be moved through.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Curse" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="6d42-9e3f-b2c5-d7a9">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Choose one of the options each time you use this Power. Target enemy gains a Curse token with one of the following effects:
+
+
+
+
+
+
+
+
+-2 Fighting Skill, -4&quot; Movement, -4&quot; to Charge rolls, -2 to Willpower, -2 to Dexterity, -1 to Attacks, -1 to Save</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Disrupt" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="e726-e8ad-9a99-d787">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Choose one of the following options each time you use this power:
+
+
+
+
+
+
+
+
+Befuddle - All enemy models within 4&quot; of the user receive a Confusion token.
+
+
+
+
+
+
+
+
+Pause - Give Target Enemy a Pause token; they may not Move or perform any Actions for the rest of the game. At the start of each of its activations, the affected enemy model may take a Dexterity check to break free in order to move and make actions as normal for the rest of the game.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Healing" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="c499-284c-b886-89c7">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Choose one of the following options each time you use this power:
+
+
+
+
+
+
+
+
+Ranged - Target Ally within 12&quot; has either 1 lost Hit Point restored or removes one status effect token.
+
+
+
+
+
+
+
+
+Close - Target Ally within 1&quot; of the caster heals 1 Hit Point and has all status effect tokens removed.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Missile" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="0aa1-bbb1-3d8b-732c">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Roll a D10 and apply the following effects against Target Enemy with no Saves allowed:
+
+
+
+
+
+
+
+
+1-4: No Effect
+5-7: 1 Wound Chart Roll
+8-9: 1 Damage
+10: 1 Damage &amp; 1 Wound Chart roll</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Protect" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="592b-3af3-cf41-37c6">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Give Target Ally a Protect token. Their Save value is +2 points higher and this bonus also applies in Melee.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Summon" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="75f1-d553-4e58-afd5">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">The Power user removes 1 Hit Point from itself that cannot be healed this game, and places a summoned model within 12&quot;. If the Willpower check to use summon is a Critical Success, the summoned model is spawned with 2 Hit Points, but the Summoner still only loses 1 Hit Point. This new model has the following stat line and starts activating as normal on the turn it is summoned. If either the summoned model or Summoner is killed, remove the summoned model from the board. Otherwise, the summoned model activates like any other model until the end of the game.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Teleport" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="c1ba-d274-4d04-6a82">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Choose one of the following options each time you use this power. Neither count as the target&apos;s activation:
+
+
+
+
+
+
+
+
+Short - Target Ally is moved up to 8&quot; and gains Flight/Agile (only for this movement).
+
+
+
+
+
+
+
+
+Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agile (only for this movement). After moving the target immediately takes a Crushing Wound Chart roll with Saves allowed.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Time Slip" typeId="af45-d003-e0f1-1151" typeName="Powers" hidden="false" id="8aa1-f22d-a291-6317">
+      <characteristics>
+        <characteristic name="Description" typeId="658b-8bf5-856e-a1c8">Give Target Ally a Time Slip Token. They may remove this token to turn any single failed To Hit, Save, Charge, or Stat Check (such as Willpower checks, etc.) roll of theirs into a success.</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -165,15 +375,29 @@
         <characteristicType name="ATK" id="e12d-8d65-c1e1-0805" kind="annotation"/>
         <characteristicType name="SAV" id="80b4-e006-c67b-0067" kind="annotation"/>
         <characteristicType name="Melee" id="ba1f-5803-6776-d687" kind="annotation"/>
+        <characteristicType name="Notes" id="7228-3d57-5220-f497" kind="longText"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Ability" id="a372-7518-7a45-fe70" hidden="false" kind="ability" sortIndex="3"/>
-    <profileType name="Trait" id="787f-3da4-c8b6-c21c" hidden="false" kind="model" sortIndex="2"/>
-    <profileType name="Power" id="af45-d003-e0f1-1151" hidden="false" kind="spell" sortIndex="5"/>
+    <profileType name="Ability" id="a372-7518-7a45-fe70" hidden="false" kind="ability" sortIndex="3">
+      <characteristicTypes>
+        <characteristicType name="Description" id="74f0-d98a-ac43-a59f" kind="longText"/>
+      </characteristicTypes>
+    </profileType>
+    <profileType name="Trait" id="787f-3da4-c8b6-c21c" hidden="false" kind="rule" sortIndex="2">
+      <characteristicTypes>
+        <characteristicType name="Description" id="b232-f734-81ad-d968" kind="longText"/>
+      </characteristicTypes>
+    </profileType>
+    <profileType name="Powers" id="af45-d003-e0f1-1151" hidden="false" kind="spell" sortIndex="5">
+      <characteristicTypes>
+        <characteristicType name="Description" id="658b-8bf5-856e-a1c8" kind="longText"/>
+      </characteristicTypes>
+    </profileType>
     <profileType name="Ranged Weapon" id="d896-9b11-188a-dfaf" hidden="false" kind="weapon" sortIndex="4">
       <characteristicTypes>
         <characteristicType name="Range" id="2cb9-ca3e-97a5-b829" kind="annotation"/>
         <characteristicType name="Shots" id="b028-8bf1-c0fe-e048" kind="annotation"/>
+        <characteristicType name="Notes" id="f791-d9cf-01d3-c189" kind="longText"/>
       </characteristicTypes>
     </profileType>
   </profileTypes>
@@ -191,7 +415,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ff75-452a-8c6b-65dd" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Toxic/Burning/Poisonous" id="8330-4c63-f572-efcf" hidden="false" type="rule" targetId="74c9-3158-3ffb-61df"/>
+            <infoLink name="Toxic/Burning/Poisonous" id="2cdc-91ab-bc10-11e0" hidden="false" type="profile" targetId="f625-c2f0-1b50-25aa"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Disciplined" hidden="false" id="76c2-d0c1-7d5a-9af5">
@@ -199,7 +423,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="53fb-c845-ff91-bdf0" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Disciplined" id="33c6-d0de-e400-9886" hidden="false" type="rule" targetId="e532-4252-cad0-e388"/>
+            <infoLink name="Disciplined" id="d333-b66a-9d46-f0bb" hidden="false" type="profile" targetId="9ec2-1aa0-58d5-6dc4"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Stealthy" hidden="false" id="8f5e-bd00-a495-47b7">
@@ -207,7 +431,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="29e5-64af-e898-1277" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Stealthy" id="761c-cfcf-bc06-0e6c" hidden="false" type="rule" targetId="8483-1b4b-520d-198d"/>
+            <infoLink name="Stealthy" id="8b4d-b3e7-821f-72de" hidden="false" type="profile" targetId="231d-9c0e-90dc-1561"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Lightning Fast" hidden="false" id="8f9c-1d7a-22f5-dfdf">
@@ -215,7 +439,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="030d-61a8-338f-3e8d" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Lightning Fast" id="58d7-a04d-198b-d43c" hidden="false" type="rule" targetId="ff14-706e-c2f4-bff4"/>
+            <infoLink name="Lightning Fast" id="078e-4ee1-8c70-9630" hidden="false" type="profile" targetId="1222-b97e-24db-683b"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Sturdy" hidden="false" id="40ff-89d0-7fd6-1d39">
@@ -223,7 +447,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ab6f-3950-05c9-f0fc" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Sturdy" id="051b-1edc-6447-f5cc" hidden="false" type="rule" targetId="3d7d-5992-f631-c186"/>
+            <infoLink name="Sturdy" id="0ef5-74ba-20f6-b6f9" hidden="false" type="profile" targetId="41ca-5850-e6fb-a77c"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Defensive Training" hidden="false" id="8146-14d4-846a-5459">
@@ -231,7 +455,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8555-b745-9e78-9c51" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Defensive Training" id="f261-ed0e-e6a0-f86d" hidden="false" type="rule" targetId="ba89-4c2b-3680-2dcb"/>
+            <infoLink name="Defensive Training" id="66e5-04a0-bca7-81b0" hidden="false" type="profile" targetId="abf0-340c-0f43-0d7f"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Life Drain" hidden="false" id="35cf-01c2-5c0a-7b6a">
@@ -239,7 +463,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f596-3989-67bf-c0e9" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Life Drain" id="cff8-cf02-9a11-9d0e" hidden="false" type="rule" targetId="9c98-673b-8960-0d83"/>
+            <infoLink name="Life Drain" id="fd30-7875-f147-484d" hidden="false" type="profile" targetId="22f6-6a9c-7427-a1c2"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Favoured by Ishtar" hidden="false" id="0b75-2d0f-c5ee-892a">
@@ -247,7 +471,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="073a-16e8-1a67-f694" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Favoured by Ishtar" id="dab0-7ceb-e704-9e22" hidden="false" type="rule" targetId="304c-7afe-9b87-5798"/>
+            <infoLink name="Favoured by Ishtar" id="233b-6ec8-fdfe-649f" hidden="false" type="profile" targetId="aa4f-442a-f9de-95ef"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Piercing" hidden="false" id="6aaf-f8e9-28ac-6a0d">
@@ -255,7 +479,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f12c-fef8-7958-7fbc" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Piercing" id="1320-cd9f-a291-c15f" hidden="false" type="rule" targetId="8218-d65e-5f8e-feaa"/>
+            <infoLink name="Piercing" id="49ff-6192-0f22-dd71" hidden="false" type="profile" targetId="acd2-91ef-b4ed-f9bb"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Excellent Shot" hidden="false" id="d6f0-2ba2-1bea-0163">
@@ -263,7 +487,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cff0-a69c-cdfa-bc72" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Excellent Shot" id="e6dd-d1db-68dc-4637" hidden="false" type="rule" targetId="09cf-2ee6-ef2e-89dc"/>
+            <infoLink name="Excellent Shot" id="0d28-4bae-4d1d-3a71" hidden="false" type="profile" targetId="d601-d86a-60f5-c302"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Fearless" hidden="false" id="b1af-cf81-c286-0094">
@@ -271,7 +495,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8b18-cde0-d9e9-43ea" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Fearless" id="1476-b76b-16d5-f927" hidden="false" type="rule" targetId="09bd-1b2a-de83-c1eb"/>
+            <infoLink name="Fearless" id="5235-a4ba-408d-063c" hidden="false" type="profile" targetId="9883-96e3-53d7-ba4f"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Clobber" hidden="false" id="af64-8411-9670-cf53">
@@ -279,7 +503,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a691-8ab7-ecc4-dc75" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Ability - Clobber" id="0032-eb15-2ef3-0171" hidden="false" type="rule" targetId="1953-b512-c74b-fd6c"/>
+            <infoLink name="Clobber" id="6db3-01d2-3a46-49b5" hidden="false" type="profile" targetId="b800-30c2-8e71-e9de"/>
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
@@ -335,7 +559,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa16-4e3f-6227-1d07" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Trait - Flight/Agile" id="c76d-419c-91a0-3c78" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+            <infoLink name="Flight/Agile" id="c76d-419c-91a0-3c78" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Power (6&quot; range)" hidden="false" id="fed2-98c8-8160-1f26">
@@ -356,7 +580,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb98-54a5-1b60-cf19" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Trait Ranged Weapon" id="2f32-1edf-4a47-2cc5" hidden="false" type="profile" targetId="c08d-34db-efe9-dd05"/>
+            <infoLink name="Ranged Weapon" id="2f32-1edf-4a47-2cc5" hidden="false" type="profile" targetId="c08d-34db-efe9-dd05"/>
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
@@ -369,7 +593,7 @@
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="1. Barrier" hidden="false" id="2f19-dc91-cf37-d230">
           <infoLinks>
-            <infoLink name="Power - Barrier" id="6708-608f-e07d-bd50" hidden="false" type="rule" targetId="0bf7-8346-ff9b-2590"/>
+            <infoLink name="Barrier" id="f1b8-cc64-1bbb-82a9" hidden="false" type="profile" targetId="e334-3c43-ce0f-0b9d"/>
           </infoLinks>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a40c-61ae-8a15-882d" includeChildSelections="false"/>
@@ -380,7 +604,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b993-7bc1-6e4a-19ad" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Curse" id="8ccc-8d18-65c5-20ec" hidden="false" type="rule" targetId="9a89-c53b-a2df-34b8"/>
+            <infoLink name="Curse" id="6121-1980-7e77-b06a" hidden="false" type="profile" targetId="6d42-9e3f-b2c5-d7a9"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="3. Disrupt" hidden="false" id="a94e-82e0-a739-6c37">
@@ -388,7 +612,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8f1b-838b-3e2d-6b0b" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Disrupt" id="ab97-1f3a-af4f-14fa" hidden="false" type="rule" targetId="f99a-fa82-84c0-2937"/>
+            <infoLink name="Disrupt" id="febe-6112-8eee-997b" hidden="false" type="profile" targetId="e726-e8ad-9a99-d787"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="4. Aura" hidden="false" id="3a54-a3ff-0799-9077">
@@ -396,7 +620,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9bd9-68aa-de83-3d2d" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Aura" id="9cb3-b59d-da06-4bd3" hidden="false" type="rule" targetId="5a0b-7c2c-9e6d-3f15"/>
+            <infoLink name="Aura" id="2ab4-ef89-9d6f-f721" hidden="false" type="profile" targetId="c799-779b-6202-881b"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="5. Summon" hidden="false" id="0d4e-1608-80b8-0f6f">
@@ -404,8 +628,8 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="375e-f17f-32f2-6d10" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Summon" id="7401-6340-ee36-355f" hidden="false" type="rule" targetId="de55-bcb6-dde5-367c"/>
             <infoLink name="Summoned" id="4cd3-e38b-405a-d8ea" hidden="false" type="profile" targetId="ab7c-68a9-2feb-df6e"/>
+            <infoLink name="Summon" id="9389-5d9e-fbc0-933b" hidden="false" type="profile" targetId="75f1-d553-4e58-afd5"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="6. Time Slip" hidden="false" id="87b4-cb13-f058-70f6">
@@ -413,7 +637,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bda1-87e6-3a7c-d43a" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Time Slip" id="c2ce-9a65-0214-9712" hidden="false" type="rule" targetId="9888-a12c-9ab0-b2c0"/>
+            <infoLink name="Time Slip" id="0c1b-654b-188b-7461" hidden="false" type="profile" targetId="8aa1-f22d-a291-6317"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="7. Teleport" hidden="false" id="a9aa-404e-cece-e50d">
@@ -421,7 +645,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b104-b721-552d-2a23" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Teleport" id="0fd4-8aa1-e41c-9d87" hidden="false" type="rule" targetId="73fb-abf2-b65f-bf2c"/>
+            <infoLink name="Teleport" id="bf7d-149f-b63e-ae07" hidden="false" type="profile" targetId="c1ba-d274-4d04-6a82"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="8. Protect" hidden="false" id="222e-a443-1259-c185">
@@ -429,7 +653,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="207e-6397-b96b-f51f" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Protect" id="a1ab-a751-6ccd-b46b" hidden="false" type="rule" targetId="aff4-3df6-700f-88f5"/>
+            <infoLink name="Protect" id="418e-8df6-b436-92ca" hidden="false" type="profile" targetId="592b-3af3-cf41-37c6"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="9. Healing" hidden="false" id="9fc9-dc9d-1408-121e">
@@ -437,7 +661,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e1a3-fd80-991f-97d6" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Healing" id="125f-0d53-fba7-a088" hidden="false" type="rule" targetId="0501-6677-a0ce-6fa6"/>
+            <infoLink name="Healing" id="2979-ee56-40f1-1cf8" hidden="false" type="profile" targetId="c499-284c-b886-89c7"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="10. Missile" hidden="false" id="850a-9cf5-beb2-d676">
@@ -445,117 +669,15 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6fba-8743-da0c-f7f6" includeChildSelections="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power - Missile" id="c4b3-ee99-59a6-71ee" hidden="false" type="rule" targetId="7fc7-71eb-a2ff-e048"/>
+            <infoLink name="Missile" id="629d-b57b-899e-e1f4" hidden="false" type="profile" targetId="0aa1-bbb1-3d8b-732c"/>
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedRules>
-    <rule name="Power - Barrier" id="0bf7-8346-ff9b-2590" hidden="false">
-      <description>Choose one of two options each time you use this power. The line must start within your range and line of sight but may stretch out of range or sight and may be in any direction:
-
-
-Hindering Barrier - Place a 6&quot; long straight line within your range that may not be moved through or over. It provides Partial Cover if shot through (+1 Save).
-
-
-Concealing Barrier - Place a 6&quot; long straight line within your range that may not be seen or shot through, but may be moved through.</description>
-    </rule>
-    <rule name="Power - Curse" id="9a89-c53b-a2df-34b8" hidden="false">
-      <description>Choose one of the options each time you use this Power. Target enemy gains a Curse token with one of the following effects:
-
-
--2 Fighting Skill, -4&quot; Movement, -4&quot; to Charge rolls, -2 to Willpower, -2 to Dexterity, -1 to Attacks, -1 to Save</description>
-    </rule>
-    <rule name="Power - Disrupt" id="f99a-fa82-84c0-2937" hidden="false">
-      <description>Choose one of the following options each time you use this power:
-
-
-Befuddle - All enemy models within 4&quot; of the user receive a Confusion token.
-
-
-Pause - Give Target Enemy a Pause token; they may not Move or perform any Actions for the rest of the game. At the start of each of its activations, the affected enemy model may take a Dexterity check to break free in order to move and make actions as normal for the rest of the game.</description>
-    </rule>
-    <rule name="Power - Aura" id="5a0b-7c2c-9e6d-3f15" hidden="false">
-      <description>Give Target Ally an Aura Token. As soon as the target ally is in base-to-base contact with an enemy, the enemy immediately takes 2 Wound Chart rolls with no Saves allowed. This resolves before Melee attacks are made.</description>
-    </rule>
-    <rule name="Power - Summon" id="de55-bcb6-dde5-367c" hidden="false">
-      <description>The Power user removes 1 Hit Point from itself that cannot be healed this game, and places a summoned model within 12&quot;. If the Willpower check to use summon is a Critical Success, the summoned model is spawned with 2 Hit Points, but the Summoner still only loses 1 Hit Point. This new model has the following stat line and starts activating as normal on the turn it is summoned. If either the summoned model or Summoner is killed, remove the summoned model from the board. Otherwise, the summoned model activates like any other model until the end of the game.
-
-
-Summoned models cannot Pray, do not give up Kill Points, any experience they earn goes to the Summoner, and they can never have their Save reduced below 4 or ignored.</description>
-    </rule>
-    <rule name="Power - Time Slip" id="9888-a12c-9ab0-b2c0" hidden="false">
-      <description>Give Target Ally a Time Slip Token. They may remove this token to turn any single failed To Hit, Save, Charge, or Stat Check (such as Willpower checks, etc.) roll of theirs into a success.</description>
-    </rule>
-    <rule name="Power - Teleport" id="73fb-abf2-b65f-bf2c" hidden="false">
-      <description>Choose one of the following options each time you use this power. Neither count as the target&apos;s activation:
-
-
-Short - Target Ally is moved up to 8&quot; and gains Flight/Agile (only for this movement).
-
-
-Long - Target Ally is moved up to 16&quot; in any direction and gains Flight/Agile (only for this movement). After moving the target immediately takes a Crushing Wound Chart roll with Saves allowed.</description>
-    </rule>
-    <rule name="Power - Protect" id="aff4-3df6-700f-88f5" hidden="false">
-      <description>Give Target Ally a Protect token. Their Save value is +2 points higher and this bonus also applies in Melee.</description>
-    </rule>
-    <rule name="Power - Healing" id="0501-6677-a0ce-6fa6" hidden="false">
-      <description>Choose one of the following options each time you use this power:
-
-
-Ranged - Target Ally within 12&quot; has either 1 lost Hit Point restored or removes one status effect token.
-
-
-Close - Target Ally within 1&quot; of the caster heals 1 Hit Point and has all status effect tokens removed.</description>
-    </rule>
-    <rule name="Power - Missile" id="7fc7-71eb-a2ff-e048" hidden="false">
-      <description>Roll a D10 and apply the following effects against Target Enemy with no Saves allowed:
-
-
-1-4: No Effect
-5-7: 1 Wound Chart Roll
-8-9: 1 Damage
-10: 1 Damage &amp; 1 Wound Chart roll</description>
-    </rule>
-    <rule name="Trait - Flight/Agile" id="e695-106b-9bf8-1bb5" hidden="false">
+    <rule name="Flight/Agile" id="e695-106b-9bf8-1bb5" hidden="false">
       <description>Models with this Trait ignore elevation when making Move Actions. They measure as normal when making Charge Actions.</description>
-    </rule>
-    <rule name="Ability - Toxic/Burning/Poisonous" id="74c9-3158-3ffb-61df" hidden="false">
-      <description>This model immediately deals 1 Burning! Token when in base-to-base contact with an enemy model.</description>
-    </rule>
-    <rule name="Ability - Disciplined" id="e532-4252-cad0-e388" hidden="false">
-      <description>At the start of each game turn, roll a D10. On a 9 or 10, this model gets a Free Action this turn when activated but may not perform the same Action twice.</description>
-    </rule>
-    <rule name="Ability - Stealthy" id="8483-1b4b-520d-198d" hidden="false">
-      <description>This model receives an extra +1 Save from cover.</description>
-    </rule>
-    <rule name="Ability - Lightning Fast" id="ff14-706e-c2f4-bff4" hidden="false">
-      <description>This model gets +2 to Run and Charge rolls. When Running, treat their Movement value as +2 higher.</description>
-    </rule>
-    <rule name="Ability - Sturdy" id="3d7d-5992-f631-c186" hidden="false">
-      <description>When this model suffers Wound Chart rolls, treat results 1-4 as Nothing.</description>
-    </rule>
-    <rule name="Ability - Defensive Training" id="ba89-4c2b-3680-2dcb" hidden="false">
-      <description>When this model is Charged, treat enemy Fighting Skill as -1 this Phase.</description>
-    </rule>
-    <rule name="Ability - Life Drain" id="9c98-673b-8960-0d83" hidden="false">
-      <description>Each time this model rolls a Critical Hit in Melee, you may heal this model 1 previously lost Hit Point instead of dealing an extra hit as normal.</description>
-    </rule>
-    <rule name="Ability - Favoured by Ishtar" id="304c-7afe-9b87-5798" hidden="false">
-      <description>Models with this rule treat rolls of 1 as a success when Praying or Looting.</description>
-    </rule>
-    <rule name="Ability - Piercing" id="8218-d65e-5f8e-feaa" hidden="false">
-      <description>When this model rolls a natural 9 or 10 to hit with a Ranged attack, the Target suffers -1 Save when trying to save this damage, in addition to any other modifiers.</description>
-    </rule>
-    <rule name="Ability - Excellent Shot" id="09cf-2ee6-ef2e-89dc" hidden="false">
-      <description>If this model Aimed, targets of its Ranged attacks do not get Cover bonuses.</description>
-    </rule>
-    <rule name="Ability - Fearless" id="09bd-1b2a-de83-c1eb" hidden="false">
-      <description>This model can only be prevented from Praying or Looting if enemies are visible and within 3&quot; of them instead of 6&quot;.</description>
-    </rule>
-    <rule name="Ability - Clobber" id="1953-b512-c74b-fd6c" hidden="false">
-      <description>When this model rolls a natural 1 or 2 to hit with a Melee attack, the Target suffers -1 Save when tying to save this damage, in addition to any other modifiers.</description>
     </rule>
   </sharedRules>
   <costTypes>
