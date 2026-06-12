@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="ef28-9244-a18e-36c3" name="Brutality Skirmish" gameSystemId="sys-498d-7e0b-2bc5-94ba" gameSystemRevision="1" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <forceEntries>
+    <forceEntry name="Moderate Army List" id="default-force" hidden="false">
+      <categoryLinks>
+        <categoryLink name="Melee" hidden="false" id="default-force-category-link" targetId="default-category">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="308f-784a-7fe5-895a" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Fast" hidden="false" id="e3b9-5c54-ff26-722d" targetId="4155-6f13-c3e0-0ca8">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="5589-cbe7-af8d-61f1" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Ranged" hidden="false" id="8cac-f28f-4212-e1b6" targetId="c347-b951-731d-53a9">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="f098-b87c-478a-80b7" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Support" hidden="false" id="2c43-e7ed-6b5f-1fd6" targetId="1f2f-b1af-42d9-80ec">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="7e7b-ebfd-277e-e6e7" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
+    </forceEntry>
+    <forceEntry name="Advanced Army List" id="81da-a8c3-7ff6-7f4f" hidden="false">
+      <categoryLinks>
+        <categoryLink name="Melee" hidden="false" id="8a7b-a2d6-f0e4-c46e" targetId="default-category">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="ad44-b400-2812-ca5a" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Fast" hidden="false" id="26d5-f433-2a19-40fa" targetId="4155-6f13-c3e0-0ca8">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="f22b-0f84-5f67-6705" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Ranged" hidden="false" id="af45-d49c-9463-6801" targetId="c347-b951-731d-53a9">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="ba1b-85fc-6e20-5918" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Support" hidden="false" id="8848-de05-befa-9e26" targetId="1f2f-b1af-42d9-80ec">
+          <constraints>
+            <constraint type="max" value="50" field="selections" scope="parent" shared="true" id="b293-be2e-8017-e0b7" percentValue="true"/>
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <sharedSelectionEntries>
+    <selectionEntry type="model" import="true" name="Berserker" hidden="false" id="049e-5602-0830-33e4">
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="9c02-b4c7-351d-f469" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="1e1b-449f-00cf-7ce6" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+      <rules>
+        <rule name="Class - Berserker" id="f953-d2e7-704e-0569" hidden="false">
+          <description>+2 to Wound Chart rolls, +1 ATK for each enemy within 6&quot; when making Melee attacks.</description>
+        </rule>
+      </rules>
+      <categoryLinks>
+        <categoryLink targetId="default-category" id="69c3-feef-5f5f-1614" primary="true" name="Melee"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <profiles>
+        <profile name="Berserker" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="d7b8-f7af-f4dc-cc27">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">6&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">5</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">6</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Cavalry" hidden="false" id="be89-fd30-895d-ca76">
+      <categoryLinks>
+        <categoryLink targetId="default-category" id="55ac-0c70-c36e-83d6" primary="true" name="Melee"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="330c-bdfa-9bb2-785f" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="fd0b-3e6f-8c7b-d634" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+      <profiles>
+        <profile name="Cavalry" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="7421-e8e0-bd90-bf1f">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">8&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">5</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">5</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">4</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">2</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Class - Cavalry" id="6509-f632-d4e4-fdda" hidden="false">
+          <description>This model cannot climb up or down.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Breacher" hidden="false" id="2193-1384-14c3-bb69">
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="default-category" id="a143-d55a-8d8a-c518" primary="true" name="Melee"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Breacher" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="351e-73ab-f1dc-4a9b">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">6&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">5</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">6</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">2</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">5</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="3748-54a9-c7a5-32b8" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="4fbe-0d0e-5641-f98f" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Beast" hidden="false" id="efaf-7a55-92b8-0dd7">
+      <profiles>
+        <profile name="Beast" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="0f75-c76b-dcf5-dd83">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">10&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">6</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">7</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Class - Beast" id="cc8a-ed10-05cd-234d" hidden="false">
+          <description>This model can re-roll its Run and Charge rolls.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="a855-a3c7-ec24-660b" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="0efe-3cff-1696-2f83" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="4155-6f13-c3e0-0ca8" id="bb68-cb9c-8c4d-e92f" primary="true" name="Fast"/>
+      </categoryLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Ambusher" hidden="false" id="1330-b24f-ff3b-a3b4">
+      <profiles>
+        <profile name="Ambusher" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="b382-35f3-fba5-ce37">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">8&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">6</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">6</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Class - Ambusher" id="9ec1-441c-468d-5294" hidden="false">
+          <description>Place this model anywhere on the table 4&quot; or more from enemy models on Game Turn 1 as its Move Action in the Movement Phase. It may act as normal in the Combat Phase.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="467e-7d0f-3e2f-5a2d" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="0ced-3688-7a1f-3e3b" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="4155-6f13-c3e0-0ca8" id="6c0d-b0b6-1626-273f" primary="true" name="Fast"/>
+      </categoryLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Assassin" hidden="false" id="31db-d83a-ce12-ba9f">
+      <profiles>
+        <profile name="Assassin" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="6825-84f4-79cb-3dae">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">8&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">6</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">6</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Class - Assassin" id="0fde-90a1-de84-9bc8" hidden="false">
+          <description>This model has Flight/Agile. This model always has the benefits of the Aura Power applied to it.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="7546-acd3-67e6-acd0" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="d67e-7675-427b-9424" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="4155-6f13-c3e0-0ca8" id="e2b4-afdc-1f5b-38a8" primary="true" name="Fast"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Trait - Flight/Agile" id="e59c-b101-6244-b6d6" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+        <infoLink name="Power - Aura" id="cb3f-2655-c47a-da07" hidden="false" type="rule" targetId="5a0b-7c2c-9e6d-3f15"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Pistolier" hidden="false" id="e1bb-6b4c-94d1-b072">
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <profiles>
+        <profile name="Pistolier" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="9af5-ee13-6852-3778">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">6&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">6</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">5</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Armed</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Pistolier Ranged Weapon (rerolls failed hit rolls)" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="3d2d-8a57-edd2-53e7">
+          <characteristics>
+            <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">10&quot;</characteristic>
+            <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Pistolier Ranged Weapon (rerolls failed hit rolls)" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="aa61-c442-e8db-e921">
+          <characteristics>
+            <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">10&quot;</characteristic>
+            <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="3922-b3a6-0a72-5b37" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="e4d5-75ef-6cb8-6ad2" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+      <categoryLinks>
+        <categoryLink targetId="c347-b951-731d-53a9" id="f1a4-538c-6262-11ea" primary="true" name="Ranged"/>
+      </categoryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Heavy Ranged" hidden="false" id="da06-21f2-e5ae-2425">
+      <profiles>
+        <profile name="Heavy Ranged" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="56a1-8a62-f178-2005">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">6&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">4</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">5</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">4</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">5</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Heavy Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="8519-fb09-fb60-4b71">
+          <characteristics>
+            <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">20&quot;</characteristic>
+            <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Class - Heavy Ranged" id="2e19-c0e7-7d41-2c60" hidden="false">
+          <description>Aiming is a Free Action for this model.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="a156-c3c5-7501-2853" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="98e1-0f7a-80aa-1f0c" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+      <categoryLinks>
+        <categoryLink targetId="c347-b951-731d-53a9" id="825a-8b7c-694c-00cc" primary="true" name="Ranged"/>
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Shredder" hidden="false" id="557c-97e9-1091-a2f0">
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="c347-b951-731d-53a9" id="c425-e807-8775-4637" primary="true" name="Ranged"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Shredder" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="cb42-f27f-57fc-23da">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">6&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">4</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">6</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">6</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Shredder Ranged Weapon" typeId="d896-9b11-188a-dfaf" typeName="Ranged Weapon" hidden="false" id="43f9-5a66-3828-abf1">
+          <characteristics>
+            <characteristic name="Range" typeId="2cb9-ca3e-97a5-b829">20&quot;</characteristic>
+            <characteristic name="Shots" typeId="b028-8bf1-c0fe-e048">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Class - Shredder" id="32b3-312a-0d49-4aae" hidden="false">
+          <description>Unsaved wounds from this weapon deal 2 Wound Chart rolls.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="8013-1001-43cd-a700" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="85d1-aa2a-bc4c-3d8c" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Specialist" hidden="false" id="237a-b77d-71f0-0196">
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="1f2f-b1af-42d9-80ec" id="67ff-d323-b948-7f9b" primary="true" name="Support"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Specialist" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="efcd-7b8e-1118-a38f">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">6&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">5</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">4</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">6</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">4</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="1585-3e8c-8e3b-6e58" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="61db-9000-31ea-7aa3" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+        <entryLink import="true" name="Powers" hidden="false" id="422b-2d06-de3b-436c" type="selectionEntryGroup" targetId="d18f-a051-03b4-33f1" sortIndex="3">
+          <constraints>
+            <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="7fd8-b78d-7247-6898-min" includeChildSelections="false"/>
+            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="7fd8-b78d-7247-6898-max" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Mobile Support" hidden="false" id="0ad6-389b-8b6b-752b">
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="1f2f-b1af-42d9-80ec" id="87cc-9d7a-aa53-378b" primary="true" name="Support"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Mobile Support" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="9883-6225-4758-82fb">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">10&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">5</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">6</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">6</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Trait - Flight/Agile" id="1f51-7cfa-a44d-6345" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="02a2-80ee-b745-3d5b" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="4dc6-6481-7250-94e3" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+        <entryLink import="true" name="Powers" hidden="false" id="35ea-b005-e4d1-6cbd" type="selectionEntryGroup" targetId="d18f-a051-03b4-33f1" sortIndex="3">
+          <constraints>
+            <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="4a99-3b60-7e6f-629c-min" includeChildSelections="false"/>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="4a99-3b60-7e6f-629c-max" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Fanatic" hidden="false" id="6598-083c-b889-9e96">
+      <costs>
+        <cost name="Points" typeId="a788-10d3-fa12-ec0e" value="1.5"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="1f2f-b1af-42d9-80ec" id="db7a-70e7-e7ba-174d" primary="true" name="Support"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Fanatic" typeId="4e72-f77b-8861-1b03" typeName="Class" hidden="false" id="dc78-ab9d-2f61-a43d">
+          <characteristics>
+            <characteristic name="MOVE" typeId="76e5-3bc5-bb46-8849">6&quot;</characteristic>
+            <characteristic name="FS" typeId="7b94-05cc-2d4b-8f55">6</characteristic>
+            <characteristic name="DEX" typeId="385d-380f-2edf-899a">5</characteristic>
+            <characteristic name="HP" typeId="3e8f-79ce-8f51-c96d">3</characteristic>
+            <characteristic name="WILL" typeId="0280-4a39-7533-2f81">6</characteristic>
+            <characteristic name="ATK" typeId="e12d-8d65-c1e1-0805">1</characteristic>
+            <characteristic name="SAV" typeId="80b4-e006-c67b-0067">3</characteristic>
+            <characteristic name="Melee" typeId="ba1f-5803-6776-d687">Unarmed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Class - Fanatic" id="97d5-ceb5-8664-830b" hidden="false">
+          <description>When using Powers, all Willpower Successes &amp; Failures are treated as Critical Successes &amp; Critical Failures.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Abilities" hidden="false" id="a46d-7bc4-b175-1db2" type="selectionEntryGroup" targetId="e2e2-0989-bbf4-e348" sortIndex="2"/>
+        <entryLink import="true" name="Traits" hidden="false" id="28e8-f957-7b38-9ce5" type="selectionEntryGroup" targetId="8b67-918e-18ca-13e3" sortIndex="1"/>
+        <entryLink import="true" name="Powers" hidden="false" id="2262-250b-32f5-2bd1" type="selectionEntryGroup" targetId="d18f-a051-03b4-33f1" sortIndex="3">
+          <constraints>
+            <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="2e7e-be96-5515-fae8-min" includeChildSelections="false"/>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="2e7e-be96-5515-fae8-max" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <entryLinks>
+    <entryLink import="true" name="Berserker" hidden="false" id="9d3b-b430-2547-ff6b" targetId="049e-5602-0830-33e4" type="selectionEntry"/>
+    <entryLink import="true" name="Breacher" hidden="false" id="4f45-f0e2-b8a8-6bb1" targetId="2193-1384-14c3-bb69" type="selectionEntry"/>
+    <entryLink import="true" name="Cavalry" hidden="false" id="09af-b7d0-7ecb-b069" targetId="be89-fd30-895d-ca76" type="selectionEntry"/>
+    <entryLink import="true" name="Ambusher" hidden="false" id="cadf-8a8e-f974-1e86" targetId="1330-b24f-ff3b-a3b4" type="selectionEntry"/>
+    <entryLink import="true" name="Assassin" hidden="false" id="cad4-fc3c-6f69-d132" targetId="31db-d83a-ce12-ba9f" type="selectionEntry"/>
+    <entryLink import="true" name="Beast" hidden="false" id="0b4f-bd9d-ad8d-a6b4" targetId="efaf-7a55-92b8-0dd7" type="selectionEntry"/>
+    <entryLink import="true" name="Pistolier" hidden="false" id="29b5-cc70-36f0-72d1" targetId="e1bb-6b4c-94d1-b072" type="selectionEntry"/>
+    <entryLink import="true" name="Heavy Ranged" hidden="false" id="2c21-8286-bb88-b3a5" targetId="da06-21f2-e5ae-2425" type="selectionEntry"/>
+    <entryLink import="true" name="Shredder" hidden="false" id="89c6-7d5b-4962-a52c" targetId="557c-97e9-1091-a2f0" type="selectionEntry"/>
+    <entryLink import="true" name="Specialist" hidden="false" id="9c67-3efe-d7e8-0c93" targetId="237a-b77d-71f0-0196" type="selectionEntry"/>
+    <entryLink import="true" name="Mobile Support" hidden="false" id="d3b4-a4d2-c58c-46ad" targetId="0ad6-389b-8b6b-752b" type="selectionEntry"/>
+    <entryLink import="true" name="Fanatic" hidden="false" id="7446-8f5a-03f2-cb4e" targetId="6598-083c-b889-9e96" type="selectionEntry"/>
+  </entryLinks>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Traits" id="8b67-918e-18ca-13e3" hidden="false">
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Movement" hidden="false" id="52e9-f482-170b-907c" sortIndex="1">
+          <modifiers>
+            <modifier type="increment" value="2" field="76e5-3bc5-bb46-8849" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="2" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" value="4" field="76e5-3bc5-bb46-8849" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33d6-eaa9-ec26-638e" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Fighting Skill" hidden="false" id="54a3-3f32-c8a6-fdb0" sortIndex="2">
+          <modifiers>
+            <modifier type="increment" value="1" field="7b94-05cc-2d4b-8f55" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="2" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" value="2" field="7b94-05cc-2d4b-8f55" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1769-ea6d-0d17-9856" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Dexterity" hidden="false" id="5ac3-60c4-d98e-775e" sortIndex="6">
+          <modifiers>
+            <modifier type="increment" value="1" field="385d-380f-2edf-899a" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="2" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" value="2" field="385d-380f-2edf-899a" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b7eb-5ff9-11b4-fe27" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Willpower" hidden="false" id="09fd-e977-fe58-c2ab" sortIndex="3">
+          <modifiers>
+            <modifier type="increment" value="1" field="0280-4a39-7533-2f81" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="2" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" value="2" field="0280-4a39-7533-2f81" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f14-8942-e039-b6d2" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Save" hidden="false" id="635d-c1bf-758e-7e49" sortIndex="5">
+          <modifiers>
+            <modifier type="increment" value="1" field="80b4-e006-c67b-0067" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="2" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" value="2" field="80b4-e006-c67b-0067" affects="profiles.Class" scope="parent">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="parent" childId="8b67-918e-18ca-13e3" shared="true" childName="Traits"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e8f7-7353-05e1-e9c7" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Flight/Agile" hidden="false" id="590c-b5da-1ab6-5024" sortIndex="4">
+          <infoLinks>
+            <infoLink name="Trait - Flight/Agile" id="2a7e-8653-4c56-a614" hidden="false" type="rule" targetId="e695-106b-9bf8-1bb5"/>
+          </infoLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="24c4-09ce-f8c6-76ba" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Power (6&quot; range)" hidden="false" id="a1ff-80dc-7609-e35a" sortIndex="7">
+          <entryLinks>
+            <entryLink import="true" name="Powers" hidden="false" id="a53e-1188-6eb8-a6cc" type="selectionEntryGroup" targetId="d18f-a051-03b4-33f1">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ff0e-1852-fb31-61b2" includeChildSelections="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8f3a-b42a-b50a-dd9d" includeChildSelections="false"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Ranged Weapon" hidden="false" id="b042-eba1-7e39-586f" sortIndex="8">
+          <infoLinks>
+            <infoLink name="Trait Ranged Weapon" id="1a31-e11d-671c-9f7a" hidden="false" type="profile" targetId="c08d-34db-efe9-dd05"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6511-657a-4560-134c" includeChildSelections="false"/>
+        <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="a131-5ae0-f122-4184" includeChildSelections="false"/>
+      </constraints>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>
